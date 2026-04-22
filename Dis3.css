@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*header*/
+header {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: #7ea7e7;
+    color:black;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*nav*/
+nav {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: #3de73d;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+}
+nav a {
+    color: #1e293b;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+/*article*/
+article {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: #4a90e6;
+    color:green;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*aside*/
+aside {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: #e9d5ff;
+    color: #4c1d95;
+    font-family: 'Times New Roman', Times, serif;
+}
+section {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: #d9f99d;
+    color: #3f6212;
+    font-family: 'Times New Roman', Times, serif;
+}
+/*footer*/
+footer {
+    margin: 20px 30px 40px 50px;
+    padding: 10px 15px 20px 25px;
+    border-top: 2px solid red;
+    border-right: 4px dotted blue;
+    border-bottom: 6px double green;
+    border-left: 3px dashed black;
+    border-radius: 10px 20px 30px 40px;
+    min-width: 300px;
+    background-color: #cbd5e1;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    }
+/*Grid se usapara que article y aside queden lado a lado */
+.main-inicio {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    background-color: transparent;
+}
+
+section {
+    grid-column: 1 / -1;
+}
+body {
+    background-color: #48c031;
+}
